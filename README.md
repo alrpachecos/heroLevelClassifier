@@ -11,16 +11,17 @@ Este projeto implementa um sistema de classificação de níveis para heróis, o
 O sistema classifica os heróis nos seguintes níveis baseados na quantidade de XP:
 
 ```
-| Faixa de XP | Nível |
-|-------------|-------|
-| ≤ 1000 | Ferro |
-| 1001 - 2000 | Bronze |
-| 2001 - 5000 | Prata |
-| 6001 - 7000 | Ouro |
-| 7001 - 8000 | Platina |
-| 8001 - 9000 | Ascendente |
-| 9001 - 10000 | Imortal |
-| > 10000 | Radiante |
+|---------------|------------|
+| Faixa de XP   | Nível      |
+|---------------|------------|
+| ≤ 1000        | Ferro      |
+| 1001 - 2000   | Bronze     |
+| 2001 - 5000   | Prata      |
+| 6001 - 7000   | Ouro       |
+| 7001 - 8000   | Platina    |
+| 8001 - 9000   | Ascendente |
+| 9001 - 10000  | Imortal    |
+| > 10000       | Radiante   |
 
 ```
 
@@ -77,5 +78,3 @@ Para usar com diferentes heróis e níveis de XP:
 Este projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes.
 
 ---
-
-**Desenvolvido com ❤️ para classificação de heróis**
